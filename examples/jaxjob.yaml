@@ -11,7 +11,7 @@ spec:
         spec:
           containers:
             - name: jax
-              image: docker.io/kubeflow/jaxjob-simple:latest
+              image: harishmobius/jaxjob-simple:latest
               command:
                 - "python3"
                 - "train.py"

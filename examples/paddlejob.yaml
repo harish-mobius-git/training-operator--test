@@ -12,7 +12,7 @@ spec:
         spec:
           containers:
             - name: paddle
-              image: registry.baidubce.com/paddlepaddle/paddle:2.4.0rc0-cpu
+              image: harishmobius/paddle:2.4.0rc0-cpu
               command:
                 - python
               args:
